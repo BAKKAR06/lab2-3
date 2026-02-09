@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Угадай число</string>
+    <string name="hint_input">Введите число</string>
+    <string name="try_to_guess">Попробуй угадать число</string>
+    <string name="ahead">Слишком большое число</string>
+    <string name="behind">Слишком маленькое число</string>
+    <string name="hit">Вы угадали!</string>
+    <string name="input_value">Ввести</string>
+    <string name="play_more">Играть снова</string>
+</resources>
